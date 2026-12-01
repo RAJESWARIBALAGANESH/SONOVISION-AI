@@ -1,0 +1,8 @@
+{
+  "name": "SonoVision AI - Fetal Ultrasound Anomaly & Plane CNN",
+  "description": "Clinical deep learning suite for fetal ultrasound plane classification, Grad-CAM attention heatmap explainability, and anomaly zone localization based on Fetal_Anomaly_CNN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
